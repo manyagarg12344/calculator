@@ -1,0 +1,148 @@
+/* body{
+	background-color: #000;;
+} 
+.box{
+	height: 50px;
+	width: 400px;
+	border-radius: 5px;
+	background-color: antiquewhite;
+	border: none;
+	outline:none;
+	color:#000;
+}
+.container{
+	height:400px;
+	margin-top: 0px;
+	width:400px;
+	display:grid;
+	grid-template-columns:repeat(4,1fr);
+	grid-template-rows:repeat(4,1fr);
+    row-gap:1px;
+    column-gap:1px;
+	font-size: 40px;
+}
+.container .items{
+	text-align:center;
+	text-justify: center;
+}
+.items{
+	margin-top:50%;
+	height: 100%;
+	width:100%;
+	color:white;
+	font-size:50px;
+	border-radius: 10px;
+	background-color:lightgrey;
+}
+
+.itcolor{
+	grid-row-start: 1;
+	grid-row-end: 3;
+	grid-column-start: 4;
+	grid-column-end: 5;
+}
+.itcolor2{
+	grid-row-start: 3;
+	grid-row-end: 5;
+	grid-column-start: 4;
+	grid-column-end: 5;
+}
+.itcolor3{
+	grid-row-start: 4;
+	grid-row-end: 5;
+	grid-column-start: 1;
+	grid-column-end: 3;
+}
+*/
+/* khgijfdip */
+*{
+	font-family:'Omega Sans';
+}
+body{
+    background-color: #343a40;
+}
+
+.container, .statContainer{
+    display:grid;
+    /* border:solid 2px red; */
+    background:linear-gradient(45deg,#003049,#132a13);
+    height:700px;
+    width:500px;
+    grid-template-rows: 100px repeat(6,1fr);
+    grid-template-columns: repeat(4,1fr);
+    row-gap: 10px;
+    column-gap: 10px;
+    padding:10px;
+    border-radius: 8px;
+    float:left;
+    margin-left:20px;
+    margin-top:20px;
+}
+.item{
+    height:100%;
+    width:100%;
+    border:2px solid #fff;
+    border-radius: 8px;
+}
+
+.item{
+    transition: .3s ease-in-out;
+    /* margin:5px; */
+}
+
+input{
+    border:none;
+    height:100%;
+    width:100%;
+    background-color: transparent;
+    font-size: 2.5REM;
+    color:#fff;
+    border:none;
+    outline:none;
+}
+
+input[value='']{
+    text-align:right;
+}
+
+/* input[value="+"]{ */
+    /* + */
+    /* .container div:nth-child(13){ */
+
+.item:hover{
+    background-color: #e5e5e555;
+    border:none;
+}
+    
+/* .container div:nth-child(1){ */
+.disp{
+    grid-column-start: 1;
+    grid-column-end: 5;
+}
+
+/* 0 */
+/* .container div:nth-child(21){ */
+/* .zero{
+    grid-column-start: 1;
+    grid-column-end: 3;
+} */
+
+/* = */
+/* .container div:nth-child(20){ */
+/* .eq{
+    /* grid-row-start: 6;
+    grid-row-end: 8;
+    grid-column-start: 4;
+    grid-column-end: 5; */
+*/
+
+#display{
+    background-color: #cccccc33;
+    height:100%;
+    width:99%;
+    border-radius: 8px;
+}
+
+input:active{
+    background-color:#343a40aa;
+}
